@@ -107,14 +107,14 @@ for row in range(21):
 
 for i in range(20): #20 세대 반복
     next_B = []
-    next_AB = []
+    next_AB = []   
     #B, AB => next_B, next_AB(독립복사)
-    for row in range(21):
+    for row in range(21): #B 복사
         new_line = []
         for col in range(21):
             new_line.append(B[row][col])
         next_B.append(new_line)
-    for row in range(21):
+    for row in range(21): #AB 복사
         new_line = []
         for col in range(21):
             new_line.append(AB[row][col])
